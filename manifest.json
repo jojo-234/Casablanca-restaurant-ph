@@ -1,0 +1,14 @@
+{
+  "name": "Casablanca Restaurant Sports Bar & Karaoke",
+  "short_name": "Casablanca",
+  "description": "The Only 24/7 Restaurant in Port Harcourt — order online, book a table, watch live football, sing karaoke.",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#0B0B0D",
+  "theme_color": "#0B0B0D",
+  "orientation": "portrait-primary",
+  "icons": [
+    { "src": "assets/logo.jpg", "sizes": "192x192", "type": "image/jpeg" },
+    { "src": "assets/logo.jpg", "sizes": "512x512", "type": "image/jpeg" }
+  ]
+}
